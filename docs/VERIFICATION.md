@@ -1,5 +1,20 @@
 # Verification notes
 
+## Unity edition — 26 December 2026
+
+The latest source-level .NET regression suite completed successfully before Android
+build validation. Verification included 1,323 match-presentation assertions,
+24,384 story-specific checks, 33,227 training-facility checks, 247,092 sponsorship
+checks, 70 full career lifecycle checks and 11,101 general checks. The catalogue
+contains 151 playable countries, 8,822 clubs and 66 firstTrial variants in each language.
+
+The match-speed test covers the nine quarter-step settings from 1× to 3×, the
+four-minute active-play half at 1×, stoppages and the official game-minute mapping.
+These are source-level results, not Unity Editor compilation or physical Android
+performance reports. The APK and gameplay captures need separate device validation.
+
+## Historical Godot edition and standalone editor
+
 ## Standalone editor 1.2.26: British English — 2 November 2026
 
 The separate Windows editor now defaults to British English, with English (UK)

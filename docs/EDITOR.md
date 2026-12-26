@@ -14,6 +14,10 @@
 
 </div>
 
+> **Legacy edition:** This published Windows editor belongs to the earlier Godot
+> game. A Unity-compatible No9Editor is planned for a later development stage.
+> Its compatibility with the current Unity game is not established.
+
 No9Editor is a **separate standalone Windows application** for creating and
 sharing football data for No9: Day One. Open a single executable and work with
 the included database. Godot and the game do not need to be installed beside it.

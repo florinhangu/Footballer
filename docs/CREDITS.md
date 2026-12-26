@@ -2,12 +2,21 @@
 
 No9: Day One is created and directed by **Florin Hangu**, with **ChatGPT and Codex** assisting development, research and creative iteration.
 
-Thank you to the people who share their work with the game-development community. The credits below were checked against bundled licenses, Godot plugin metadata, asset source records and upstream project pages on 12 October 2026.
+## Current Unity edition
+
+- **[Unity](https://unity.com/)** — the runtime engine for the current Android-first reimplementation.
+- **ChatGPT and Codex** — [OpenAI](https://openai.com/), development assistance, research, original artwork and creative iteration.
+- **[Sortitoutsi](https://sortitoutsi.net/football-manager-2027/database)** — FM27 reference data used to research club ratings and senior training facilities. No9 is an independent project.
+- The current presentation uses original No9 story artwork and the approved kit artwork reference. See [media provenance](../media/README.md).
+
+## Historical Godot edition and No9Editor
+
+Thank you to the people who share their work with the game-development community. The archival credits below were checked against bundled licenses, Godot plugin metadata, asset source records and upstream project pages on 12 October 2026. They describe the original Godot game and its standalone editor, not necessarily assets used in the current Unity reimplementation.
 
 ## Engine and development support
 
 - **Godot Engine** — Juan Linietsky, Ariel Manzur and the [Godot contributors](https://github.com/godotengine/godot). [MIT notice](licenses/godot-MIT.txt).
-- **ChatGPT and Codex** — [OpenAI](https://openai.com/), used for development assistance. Godot is the runtime engine; these tools are credited for their role in making the project.
+- **ChatGPT and Codex** — [OpenAI](https://openai.com/), used for development assistance. Godot was the runtime engine of the historical edition; these tools are credited for their role in making the project.
 
 ## Characters, environment assets and interface resources
 

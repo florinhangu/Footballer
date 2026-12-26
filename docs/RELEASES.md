@@ -1,6 +1,6 @@
 # Downloads
 
-## No9Editor
+## Legacy No9Editor (Godot edition)
 
 **Standalone football database, kit and stadium editor for Windows 64-bit.**
 
@@ -26,9 +26,11 @@ cae73b5c4377fa77c9e4e580919de3003e1c57999a32d83967d0e38e8e103192
 
 [Download SHA256SUMS.txt](https://github.com/florinhangu/Footballer/releases/download/no9editor-v1.2.56/SHA256SUMS.txt).
 
-## No9: Day One
+## No9: Day One — Unity edition
 
-The game is an offline footballer career with 2D and 3D matches, training,
-club football and international competitions. [Explore the game](../README.md).
+The current game is an Android-first offline football career with playable 2D matches,
+training, contracts, a living football world and city activities. [Explore the game](../README.md).
 
-A public game build is not available from this repository.
+The Unity game is in private development/testing; a public APK is not available from this
+repository. 3D presentation and a compatible editor are planned separately. The Windows
+editor above belongs to the historical Godot edition; it is not presented as the Unity editor.
