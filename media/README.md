@@ -16,8 +16,16 @@ kit design reference at its native preview resolution, not a Unity runtime captu
 | `FanPhoto.jpg` | Fan photo milestone |
 | `kit-artwork.png` | Crest, manufacturer mark, outlined sponsor and material treatment |
 
-New Unity gameplay screenshots should be added only from the actual running game
-or installed Android build, not from interface mock-ups.
+## Unity development previews
+
+`unity/previews/` contains the separately approved development previews of the
+2D match, training, career pages, phone and City minigames. They are not actual
+APK screenshots. The values shown are demonstrative, and the final design may
+differ in details. See the [complete preview gallery](../docs/PREVIEWS.md).
+Each file is the original standalone image, without rescaling or merging.
+
+New Unity gameplay screenshots should be added separately only from the actual
+running game or installed Android build.
 
 ## Historical Godot edition
 

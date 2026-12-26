@@ -8,7 +8,7 @@
 
 **Unity 6 · Android first · Offline career · Tap & swipe · English (UK) / Romanian**
 
-[Your career](#your-career-starts-here) · [Match day](#step-onto-the-pitch) · [The football world](#a-world-that-keeps-playing) · [Development](#development-status)
+[Your career](#your-career-starts-here) · [Match day](#step-onto-the-pitch) · [The football world](#a-world-that-keeps-playing) · [Preview gallery](docs/PREVIEWS.md) · [Development](#development-status)
 
 </div>
 
@@ -20,6 +20,12 @@ fitness and relationships with the football world shape the career you build.
 The current game is being rebuilt in **Unity** for Android, preserving its
 original football database and Authority Match Engine (ME) while redesigning
 the interface and interactive systems.
+
+<div align="center">
+  <a href="media/unity/previews/match-2d.png"><img src="media/unity/previews/match-2d.png" width="43%" alt="Live match view"></a>
+  <a href="media/unity/previews/training-2d.png"><img src="media/unity/previews/training-2d.png" width="43%" alt="Passing accuracy drill"></a>
+</div>
+<p align="center"><em>2D match and training development previews. Each image opens separately at its original resolution. These are approved interface previews, not APK screenshots; displayed values are illustrative.</em></p>
 
 ## Your career starts here
 
@@ -38,6 +44,12 @@ club offers and negotiate your first contract.
   not lock the senior national team; the accepted senior selection does.
 - Follow club and country appearances, career history, personal records,
   honours, injuries, recovery and retirement decisions in a locally saved career.
+
+<div align="center">
+  <a href="media/unity/previews/career-home.png"><img src="media/unity/previews/career-home.png" width="43%" alt="Career dashboard and recent form"></a>
+  <a href="media/unity/previews/player-profile.png"><img src="media/unity/previews/player-profile.png" width="43%" alt="Player profile"></a>
+</div>
+<p align="center"><em>Development previews: career dashboard and player profile.</em></p>
 
 ## Step onto the pitch
 
@@ -73,6 +85,12 @@ Your starting boots are permanent. Later pairs come in 25 colour palettes,
 with differing durability, bonuses and penalties. Equip and manage your
 purchases through the inventory.
 
+<div align="center">
+  <a href="media/unity/previews/training-2d.png"><img src="media/unity/previews/training-2d.png" width="43%" alt="Passing accuracy drill"></a>
+  <a href="media/unity/previews/training-result.png"><img src="media/unity/previews/training-result.png" width="43%" alt="Training result and attribute gains"></a>
+</div>
+<p align="center"><em>Development previews: interactive passing drill and the post-training result.</em></p>
+
 ## A world that keeps playing
 
 Football continues beyond the team you represent. Domestic seasons, cups,
@@ -100,6 +118,12 @@ international competition definitions retain the original game structure.
 Club ratings and senior training facilities have been reviewed and updated.
 Where a value could not be verified, the game's existing calibrated data has
 been retained. No9 is an independent football career game.
+
+<div align="center">
+  <a href="media/unity/previews/career-calendar.png"><img src="media/unity/previews/career-calendar.png" width="43%" alt="Competition-coloured fixture calendar"></a>
+  <a href="media/unity/previews/team-overview.png"><img src="media/unity/previews/team-overview.png" width="43%" alt="Team overview and coach"></a>
+</div>
+<p align="center"><em>Development previews: the fixture calendar and team/coach overview. Kit branding and rating details have since been refined.</em></p>
 
 ## Moments that make a career
 
@@ -137,6 +161,20 @@ include eight playable minigames with NPC opponents: billiards, bowling,
 darts, tennis, air hockey, chess, backgammon and Texas Hold'em. The minigames
 are fictional in-game leisure activities, not real-money gambling.
 
+<div align="center">
+  <a href="media/unity/previews/phone.png"><img src="media/unity/previews/phone.png" width="43%" alt="In-game phone apps"></a>
+  <a href="media/unity/previews/city.png"><img src="media/unity/previews/city.png" width="43%" alt="City and leisure categories"></a>
+</div>
+<p align="center"><em>Development previews: in-game phone and city hub.</em></p>
+
+<div align="center">
+  <a href="media/unity/previews/billiards.png"><img src="media/unity/previews/billiards.png" width="43%" alt="Billiards"></a>
+  <a href="media/unity/previews/darts.png"><img src="media/unity/previews/darts.png" width="43%" alt="Darts"></a>
+</div>
+<p align="center"><em>Development previews: two of the eight interactive city minigames.</em></p>
+
+[Explore all eight minigame previews and additional match screens](docs/PREVIEWS.md).
+
 ## Your club's identity
 
 Club and national-team colours are used to generate recognisable home, away
@@ -161,14 +199,17 @@ designs, technical manufacturer marks and a large fictional sponsor catalogue.
 
 **The Unity edition is in active Android development and private testing.** The
 presented football, training, career, economic, story and city systems are the
-current implementation; source-level regression tests have been run. Unity APK
-compilation and physical-device validation are separate stages. A public APK
-has not been released from this presentation repository.
+current implementation; source-level regression tests have been run. The latest
+private Android build (B12) compiled successfully. Physical-device validation is
+the next stage. A public APK has not been released from this presentation
+repository.
 
 The new **3D match presentation and Unity-compatible No9Editor are future
 work**, as is match audio. The historical Godot edition and its Windows editor
-are separate from the current Unity game. Their earlier screenshots and
-downloads remain available as an archive, not as evidence of Unity gameplay.
+are separate from the current Unity game. Their earlier screenshots and downloads
+remain in the archive, not as evidence of Unity gameplay. The Unity interface
+previews above are development examples; official APK screenshots will be added
+after device testing.
 
 [Legacy game screenshots](media/game/) · [Legacy No9Editor](docs/EDITOR.md) ·
 [Downloads and status](docs/RELEASES.md) · [Verification](docs/VERIFICATION.md) ·
