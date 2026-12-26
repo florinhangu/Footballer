@@ -88,7 +88,7 @@ career year from July to June.
 | Domestic leagues in the world-season verification | **403** |
 | International competition definitions | **24** |
 | Trophy catalogue illustrations | **583** |
-| Club ratings associated with FM27 reference data | **6,173** |
+| Updated club ratings | **6,173** |
 | Training-facility entries completed (distinct clubs) | **3,430 (3,413)** |
 | Original story variants per language (including trials) | **1,632** |
 | Contextual story backgrounds | **34** |
@@ -97,10 +97,9 @@ The original club identities and competition data remain the foundation.
 Domestic league formats have been reviewed against football regulations, with
 adaptations where the existing club catalogue requires them. The 24
 international competition definitions retain the original game structure.
-Club ratings use researched [FM27 database references from Sortitoutsi](https://sortitoutsi.net/football-manager-2027/database)
-where verified. Unmatched clubs retain the game's legacy-data calibration.
-Training facilities use the verified Training Facilities category, not Youth
-Facilities. No9 is an independent game, not an official Football Manager product.
+Club ratings and senior training facilities have been reviewed and updated.
+Where a value could not be verified, the game's existing calibrated data has
+been retained. No9 is an independent football career game.
 
 ## Moments that make a career
 

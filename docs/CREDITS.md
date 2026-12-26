@@ -6,7 +6,6 @@ No9: Day One is created and directed by **Florin Hangu**, with **ChatGPT and Cod
 
 - **[Unity](https://unity.com/)** — the runtime engine for the current Android-first reimplementation.
 - **ChatGPT and Codex** — [OpenAI](https://openai.com/), development assistance, research, original artwork and creative iteration.
-- **[Sortitoutsi](https://sortitoutsi.net/football-manager-2027/database)** — FM27 reference data used to research club ratings and senior training facilities. No9 is an independent project.
 - The current presentation uses original No9 story artwork and the approved kit artwork reference. See [media provenance](../media/README.md).
 
 ## Historical Godot edition and No9Editor
