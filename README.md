@@ -1,18 +1,18 @@
 <div align="center">
 
-# No9: Day One
+# Footballer
 
-### Every career begins with a chance.
+### A tale beyond the pitch.
 
 **A single-player football career game about becoming a professional, earning your place and building a life beyond the pitch.**
 
 **Unity 6 · Android first · Offline career · Tap & swipe · English (UK) / Romanian**
 
-[Your career](#your-career-starts-here) · [Match day](#step-onto-the-pitch) · [The football world](#a-world-that-keeps-playing) · [Preview gallery](docs/PREVIEWS.md) · [Development](#development-status)
+[Your career](#your-career-starts-here) · [Match day](#step-onto-the-pitch) · [The football world](#a-world-that-keeps-playing) · [Preview gallery](docs/PREVIEWS.md) · [Editor](docs/FOOTBALLER-EDITOR.md) · [Development](#development-status)
 
 </div>
 
-No9 puts you in the boots of **one footballer**, not the manager of a club. Start
+Footballer puts you in the boots of **one footballer**, not the manager of a club. Start
 at 15, with no club, take your chances at youth trials, earn a contract and
 decide how you want to grow as a player. Your performances, decisions, finances,
 fitness and relationships with the football world shape the career you build.
@@ -117,7 +117,7 @@ adaptations where the existing club catalogue requires them. The 24
 international competition definitions retain the original game structure.
 Club ratings and senior training facilities have been reviewed and updated.
 Where a value could not be verified, the game's existing calibrated data has
-been retained. No9 is an independent football career game.
+been retained. Footballer is an independent football career game.
 
 <div align="center">
   <a href="media/unity/previews/career-calendar.png"><img src="media/unity/previews/career-calendar.png" width="43%" alt="Competition-coloured fixture calendar"></a>
@@ -199,21 +199,14 @@ designs, technical manufacturer marks and a large fictional sponsor catalogue.
 
 **The Unity edition is in active Android development and private testing.** The
 presented football, training, career, economic, story and city systems are the
-current implementation; source-level regression tests have been run. The latest
-private Android build (B12) compiled successfully. Physical-device validation is
-the next stage. A public APK has not been released from this presentation
+current implementation; source-level regression tests have been run. Private Android builds have been tested on physical devices. The current build is undergoing further validation. A public APK has not been released from this presentation
 repository.
 
-The new **3D match presentation and Unity-compatible No9Editor are future
-work**, as is match audio. The historical Godot edition and its Windows editor
-are separate from the current Unity game. Their earlier screenshots and downloads
-remain in the archive, not as evidence of Unity gameplay. The Unity interface
+The 2D edition includes match audio and a separate **Footballer Editor** for Windows and Linux. The editor is in private testing, with public downloads planned after validation. The 3D match presentation remains future work. The Unity interface
 previews above are development examples; official APK screenshots will be added
 after device testing.
 
-[Legacy game screenshots](media/game/) · [Legacy No9Editor](docs/EDITOR.md) ·
-[Downloads and status](docs/RELEASES.md) · [Verification](docs/VERIFICATION.md) ·
-[Credits](docs/CREDITS.md)
+[Footballer Editor](docs/FOOTBALLER-EDITOR.md) · [Downloads and status](https://github.com/florinhangu/Footballer/releases) · [Credits](docs/CREDITS.md)
 
 <div align="center">
 
