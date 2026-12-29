@@ -1,12 +1,20 @@
 # Unity edition — development preview gallery
 
 These are the selected interface design previews used during the
-development of No9's Unity edition. They are **not screenshots from an installed
+development of Footballer's Unity edition. They are **not screenshots from an installed
 APK**. Example players, teams, scores, amounts and statistics illustrate the
 interface; later revisions may alter some UI details. Each image is an original
 full-resolution standalone file. Select an image to open it.
 
-[Return to No9](../README.md)
+[Return to Footballer](../README.md)
+
+## 3D motion research
+
+- [Running locomotion - R4 comparison](../media/unity/previews/locomotion-r4-comparison.mp4) (8.6 seconds)
+- [Idle and turning - R4 preview](../media/unity/previews/idle-turn-r4-preview.mp4) (7.9 seconds)
+
+These are original, silent Blender developmental motion previews. They are not
+recorded Android gameplay, Unity match captures or performance benchmarks.
 
 ## Match day
 <div align="center">

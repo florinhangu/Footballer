@@ -73,6 +73,18 @@ as you play.
   200 historical/contextual lines, chosen according to the actual event, stage,
   competition and teams involved.
 
+### 3D motion research
+
+Original modular male and female footballer models are in development. The
+character pipeline includes Unity Humanoid rigs, fitted football kits with
+interchangeable colour patterns, modular hair and facial controls, and a 3D
+training environment for testing movement.
+
+[Running locomotion - R4 comparison](media/unity/previews/locomotion-r4-comparison.mp4) · [Idle and turning - R4 preview](media/unity/previews/idle-turn-r4-preview.mp4)
+
+*Original, silent Blender development renders of character movement, not captures
+of an installed APK or the 3D match engine.*
+
 ## Earn your place
 
 Train in **20 interactive 2D football drills**, with a separate recovery option.
@@ -202,11 +214,19 @@ presented football, training, career, economic, story and city systems are the
 current implementation; source-level regression tests have been run. Private Android builds have been tested on physical devices. The current build is undergoing further validation. A public APK has not been released from this presentation
 repository.
 
-The 2D edition includes match audio and a separate **Footballer Editor** for Windows and Linux. The editor is in private testing, with public downloads planned after validation. The 3D match presentation remains future work. The Unity interface
-previews above are development examples; official APK screenshots will be added
-after device testing.
+The current private Android build (3.1.163, version code 21) has been installed
+on a physical Android device; gameplay validation for this build is pending.
 
-[Footballer Editor](docs/FOOTBALLER-EDITOR.md) · [Downloads and status](https://github.com/florinhangu/Footballer/releases) · [Credits](docs/CREDITS.md)
+The 2D edition includes match audio and a separate **Footballer Editor**.
+The standalone Windows editor is in private testing; a Linux distribution and
+public downloads are planned after validation. The editor supports club profiles,
+2D equipment artwork, competition regulations (including multi-stage league
+formats), and data-pack exports. 3D training and character-animation prototypes
+are under active development; full 3D match gameplay remains future work. The
+interface and motion previews are development examples, not evidence of device
+performance. Official APK screenshots will be added after device testing.
+
+[Footballer Editor](docs/FOOTBALLER-EDITOR.md) · [Downloads and status](https://github.com/florinhangu/Footballer/releases) · [Credits](docs/CREDITS.md) · [Audio recording credits](docs/AUDIO-CREDITS.md)
 
 <div align="center">
 
